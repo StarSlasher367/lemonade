@@ -1,0 +1,34 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #F5F3E7;
+  color: #000000;
+}
+
+.nav-item {
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 20px 40px;
+  margin-bottom: 20px;
+  display: block;
+  border-radius: 8px;
+  transition: outline 0.2s ease-in-out, background-color 0.2s;
+  margin-left: 10px;
+  margin-right: 10px;
+  outline: 2px solid transparent;
+}
+
+.nav-item:hover {
+  outline: 2px solid rgba(0, 0, 0, 0.15);
+  background-color: rgba(255, 255, 255, 0.1);
+}
