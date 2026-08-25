@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "sender": "system",
+    "text": "There is a critical individual who needs help! Press 0 to decline and 1 to connect.",
+    "isOwn": false
+  },
+  {
+    "id": 2,
+    "sender": "user",
+    "text": "1",
+    "isOwn": true
+  },
+  {
+    "id": 3,
+    "sender": "client",
+    "text": "Hello doctor. I feel anxious.",
+    "isOwn": false
+  }
+]

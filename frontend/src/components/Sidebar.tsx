@@ -9,6 +9,7 @@ const Sidebar: React.FC = () => {
     { name: 'Dashboard', path: '/dashboard' },
     { name: 'Alerts', path: '/alerts' },
     { name: 'Chat-box', path: '/chat' },
+    { name: 'Checklist', path: '/checklist' },
     { name: 'Profile', path: '/profile' },
     { name: 'Logout', path: '/logout' },
   ];

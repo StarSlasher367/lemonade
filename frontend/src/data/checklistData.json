@@ -1,0 +1,17 @@
+{
+  "Daily": [
+    { "id": "d3", "label": "Lunch", "completed": false },
+    { "id": "d4", "label": "Dinner", "completed": false },
+    { "id": "d5", "label": "Meditation (10 mins)", "completed": false }
+  ],
+  "Monthly": [
+    { "id": "m1", "label": "Therapist Visit", "completed": false },
+    { "id": "m2", "label": "Review monthly budget", "completed": false },
+    { "id": "m3", "label": "Pay rent/mortgage", "completed": false }
+  ],
+  "Yearly": [
+    { "id": "y1", "label": "Annual Physical Checkup", "completed": false },
+    { "id": "y2", "label": "Dental Checkup", "completed": false },
+    { "id": "y3", "label": "Review Annual Goals", "completed": false }
+  ]
+}

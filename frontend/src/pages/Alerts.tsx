@@ -1,7 +1,7 @@
 import React from 'react';
 import Sidebar from '../components/Sidebar';
 import { theme } from '../theme';
-import { mockAlerts } from '../data/mockData';
+import mockAlerts from '../data/alertsData.json';
 
 const Alerts: React.FC = () => {
   return (

@@ -1,0 +1,28 @@
+[project]
+name = "lemonade"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Atharva", email = "deore.atharva@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.141.1",
+    "langchain-core>=1.6.0",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.2.11",
+    "pydantic>=2.13.4",
+    "uvicorn>=0.52.4",
+]
+
+[project.scripts]
+lemonade = "lemonade:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pyright]
+extraPaths = ["backend"]
+

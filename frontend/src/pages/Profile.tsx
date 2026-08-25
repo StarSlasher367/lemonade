@@ -1,7 +1,7 @@
 import React from 'react';
 import Sidebar from '../components/Sidebar';
 import { theme } from '../theme';
-import { mockProfile } from '../data/mockData';
+import mockProfile from '../data/profileData.json';
 import { User } from 'lucide-react';
 
 const Profile: React.FC = () => {
